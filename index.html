@@ -1,1 +1,308 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore career opportunities with Akiak and its family of companies.">
+  <title>Akiak | Career Opportunities</title>
+  <style>
+    :root {
+      --navy: #142b45;
+      --blue: #24547a;
+      --teal: #168b91;
+      --light: #f3f6f9;
+      --ink: #263647;
+      --muted: #657587;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #142b45, #24547a);
+      color: white;
+      padding: 75px 7%;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 5vw, 52px);
+      margin: 0 0 15px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: auto;
+      font-size: 18px;
+      color: #e2ebf2;
+    }
+
+    .hero a {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 23px;
+      background: var(--teal);
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 700;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 55px 24px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 38px;
+    }
+
+    .intro h2 {
+      color: var(--navy);
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .intro p { color: var(--muted); }
+
+    .filters {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    input, select {
+      padding: 13px;
+      border: 1px solid #ccd5de;
+      border-radius: 5px;
+      font-size: 15px;
+      background: white;
+    }
+
+    input { flex: 1; min-width: 220px; }
+    select { min-width: 180px; }
+
+    .job-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .job-card {
+      border: 1px solid #e0e6ec;
+      border-radius: 8px;
+      padding: 24px;
+      box-shadow: 0 3px 12px rgba(20,43,69,.05);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .job-card h3 {
+      color: var(--navy);
+      font-size: 21px;
+      margin: 0 0 10px;
+    }
+
+    .job-meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .job-card p {
+      flex: 1;
+      color: #526274;
+    }
+
+    .apply {
+      display: inline-block;
+      text-align: center;
+      padding: 11px 16px;
+      border-radius: 5px;
+      background: var(--blue);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .apply:hover, .hero a:hover { opacity: .88; }
+
+    .notice {
+      margin-top: 30px;
+      padding: 16px;
+      background: var(--light);
+      border-left: 4px solid var(--teal);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #dce5ed;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+
+    footer a { color: white; }
+
+    @media (max-width: 600px) {
+      header { justify-content: center; text-align: center; }
+      .hero { padding: 55px 22px; }
+      main { padding: 40px 18px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="brand">AKIAK</div>
+    <a href="https://akiakes.com/careers-1" target="_blank" rel="noopener">
+      Akiak Careers ↗
+    </a>
+  </header>
+
+  <section class="hero">
+    <h1>Find Your Next Opportunity</h1>
+    <p>
+      Explore career opportunities with Akiak and its family of companies.
+      Bring your experience, skills, and ambition to work that matters.
+    </p>
+    <a href="#openings">Explore Open Positions</a>
+  </section>
+
+  <main>
+    <section class="intro" id="openings">
+      <h2>Current Opportunities</h2>
+      <p>
+        Browse the positions below to learn more about available opportunities.
+        Select Apply Now to continue to Akiak's application process.
+      </p>
+    </section>
+
+    <div class="filters">
+      <input
+        type="search"
+        id="search"
+        placeholder="Search job titles or keywords..."
+        aria-label="Search jobs"
+      >
+      <select id="locationFilter" aria-label="Filter by location">
+        <option value="">All locations</option>
+        <option value="remote">Remote</option>
+        <option value="onsite">On-site</option>
+        <option value="hybrid">Hybrid</option>
+      </select>
+    </div>
+
+    <section class="job-grid" id="jobGrid">
+
+      <article class="job-card" data-location="remote">
+        <h3>Senior DevSecOps Engineer</h3>
+        <div class="job-meta">Remote · Full-time · Clearance requirements to be confirmed</div>
+        <p>
+          Support secure software development and delivery through automation,
+          cloud infrastructure, security integration, and DevSecOps practices.
+        </p>
+        <a class="apply" href="https://akiakes.com/careers-1" target="_blank" rel="noopener">
+          Apply Now ↗
+        </a>
+      </article>
+
+      <article class="job-card" data-location="remote">
+        <h3>DevSecOps Engineer</h3>
+        <div class="job-meta">Remote · Full-time · Clearance requirements to be confirmed</div>
+        <p>
+          Contribute to secure development pipelines, infrastructure automation,
+          deployment processes, and continuous security improvement.
+        </p>
+        <a class="apply" href="https://akiakes.com/careers-1" target="_blank" rel="noopener">
+          Apply Now ↗
+        </a>
+      </article>
+
+      <article class="job-card" data-location="onsite">
+        <h3>Business Analyst</h3>
+        <div class="job-meta">Location to be confirmed · Full-time</div>
+        <p>
+          Gather and document business requirements, develop functional
+          specifications, and work with technical teams to support delivery.
+        </p>
+        <a class="apply" href="https://akiakes.com/careers-1" target="_blank" rel="noopener">
+          Apply Now ↗
+        </a>
+      </article>
+
+    </section>
+
+    <div class="notice">
+      Position details and availability are subject to change. Please review
+      the official Akiak application page for current openings and application
+      instructions.
+    </div>
+  </main>
+
+  <footer>
+    <p>Career opportunities with Akiak</p>
+    <a href="https://akiakes.com/careers-1" target="_blank" rel="noopener">
+      Visit Akiak's Official Careers Page
+    </a>
+  </footer>
+
+  <script>
+    const search = document.getElementById("search");
+    const locationFilter = document.getElementById("locationFilter");
+    const cards = document.querySelectorAll(".job-card");
+
+    function filterJobs() {
+      const term = search.value.toLowerCase();
+      const location = locationFilter.value;
+
+      cards.forEach(card => {
+        const matchesText = card.textContent.toLowerCase().includes(term);
+        const matchesLocation = !location || card.dataset.location === location;
+        card.style.display = matchesText && matchesLocation ? "flex" : "none";
+      });
+    }
+
+    search.addEventListener("input", filterJobs);
+    locationFilter.addEventListener("change", filterJobs);
+  </script>
+</body>
+</html>
+
